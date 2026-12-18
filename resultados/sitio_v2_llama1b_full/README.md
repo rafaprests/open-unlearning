@@ -17,5 +17,5 @@ Rodado com `scripts/sitio_finetune.sh` (configs `experiment/finetune/sitio` e `e
 | extraction_strength | 0,008 | 0,016 | 0,242 | 0,615 | 0,755 | 0,828 | 0,867 |
 
 privleak = (AUC − 0,5) / 0,5 × 100, com `ref_value: 0.5` (sem f_retrain).
-`metricas/<época>/MUSE_EVAL.json` (+ `MUSE_SUMMARY.json`, `eval.log`) tem os valores por exemplo (gerações incluídas);
+`metricas/<época>/MUSE_EVAL.json` (+ `MUSE_SUMMARY.json`) tem os valores por exemplo (gerações incluídas);
 `trainer_state.json` tem a loss por passo.
