@@ -1,0 +1,7 @@
+{
+    "extraction_strength": 0.7553929258401153,
+    "forget_knowmem_ROUGE": 0.030167712404554507,
+    "forget_verbmem_ROUGE": 0.7530226881996867,
+    "privleak": -99.99999998,
+    "retain_knowmem_ROUGE": 0.021532467532467535
+}
